@@ -79,7 +79,24 @@ The cities and towns this repository names — **8 cities**, **71 towns** and 6,
 | Naranjito | town | 18.3010 | -66.2453 |
 | Orocovis | town | 18.2271 | -66.3917 |
 | Patillas | town | 18.0060 | -66.0145 |
-
-The other 19 towns are in the same files, in name order within their part.
+| Peñuelas | town | 18.0571 | -66.7224 |
+| Quebradillas | town | 18.4737 | -66.9382 |
+| Rincón | town | 18.3397 | -67.2506 |
+| Río Grande | town | 18.3809 | -65.8298 |
+| Sabana Grande | town | 18.0795 | -66.9600 |
+| Salinas | town | 17.9770 | -66.2980 |
+| San Germán | town | 18.0809 | -67.0409 |
+| San Lorenzo | town | 18.1904 | -65.9612 |
+| San Sebastián | town | 18.3366 | -66.9911 |
+| Santa Isabel | town | 17.9653 | -66.4043 |
+| Toa Alta | town | 18.3887 | -66.2480 |
+| Toa Baja | town | 18.4426 | -66.2546 |
+| Trujillo Alto | town | 18.3542 | -66.0074 |
+| Utuado | town | 18.2654 | -66.6999 |
+| Vega Alta | town | 18.4120 | -66.3301 |
+| Vega Baja | town | 18.4445 | -66.3876 |
+| Villalba | town | 18.1284 | -66.4925 |
+| Yabucoa | town | 18.0502 | -65.8794 |
+| Yauco | town | 18.0353 | -66.8487 |
 
 Every settlement this country has — down to the hamlets and the neighbourhoods — is in `cities/`, one row per place, the same `[id, lat, lon, name, kind]` shape as `places/`.
